@@ -17,6 +17,7 @@ import ArticleTrauma from "@/pages/ArticleTrauma";
 import ArticleFlashbacks from "@/pages/ArticleFlashbacks";
 import ArticleBoundaries from "@/pages/ArticleBoundaries";
 import ArticleCreativeHealing from "@/pages/ArticleCreativeHealing";
+import OnlineJournal from "@/pages/OnlineJournal";
 import NotFound from "@/pages/NotFound";
 
 function Router() {
@@ -40,6 +41,7 @@ function Router() {
         <Route path="/article-emotional-flashbacks" component={ArticleFlashbacks} />
         <Route path="/article-boundaries" component={ArticleBoundaries} />
         <Route path="/article-creative-healing" component={ArticleCreativeHealing} />
+        <Route path="/online-journal" component={OnlineJournal} />
         <Route component={NotFound} />
       </Switch>
     </Layout>

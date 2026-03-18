@@ -12,6 +12,7 @@ const navLinks = [
   { href: "/event", label: "Event" },
   { href: "/get-involved", label: "Get Involved" },
   { href: "/app", label: "App" },
+  { href: "/online-journal", label: "Online Journal" },
 ];
 
 function Header() {

@@ -1,0 +1,148 @@
+Apply the following updates to my existing website.
+
+This is a precision update. Do NOT redesign, simplify, or reinterpret anything.
+
+----------------------------------------
+PRIMARY OBJECTIVES
+----------------------------------------
+
+1. Add a new page:
+   /online-journal.html
+
+2. Preserve the Vision page EXACTLY as it currently exists:
+   https://findingeden.info/vision
+
+3. Apply "PT Serif" as the primary body font across the site WITHOUT breaking layout or design.
+
+----------------------------------------
+GLOBAL RULES (STRICT)
+----------------------------------------
+
+- Do NOT redesign any page
+- Do NOT remove or rewrite content
+- Do NOT restructure layout
+- Do NOT modify spacing systems
+- Do NOT alter the Vision page in any way
+- Only perform the exact operations below
+
+----------------------------------------
+STEP 1 — DUPLICATE EXISTING JOURNAL PAGE SAFELY
+----------------------------------------
+
+Locate the EXISTING Share Your Story page inside the project.
+
+If it exists as a file (e.g. share-your-story.html or similar):
+
+→ DUPLICATE that file
+→ Rename the duplicate to:
+   online-journal.html
+
+DO NOT rebuild from scratch if the file exists.
+
+----------------------------------------
+IF the page is NOT stored locally:
+----------------------------------------
+
+Recreate the page using the live version:
+https://findingeden.info/share-your-story
+
+BUT:
+- Match structure exactly (sections, containers, hierarchy)
+- Do NOT summarize or generate new content
+- Do NOT simplify prompts
+- Preserve tone and layout as closely as possible
+
+----------------------------------------
+STEP 2 — MODIFY DUPLICATE ONLY
+----------------------------------------
+
+Inside online-journal.html ONLY:
+
+1. Change page title to:
+   Online Journal
+
+2. Add a header section at the top:
+
+   Title: Online Journal  
+   Subtext: A space to reflect, process, and reconnect with yourself.
+
+3. REMOVE ONLY:
+   - Form elements
+   - Input fields
+   - Submit buttons
+   - Formspree integration
+
+4. KEEP:
+   - All journal-style content
+   - All prompts
+   - All layout sections
+   - All containers and styling structure
+
+----------------------------------------
+STEP 3 — NAVIGATION UPDATE
+----------------------------------------
+
+Add this link to the main navigation:
+
+<a href="/online-journal.html">Online Journal</a>
+
+Do NOT remove any existing links.
+Do NOT alter navigation structure.
+
+----------------------------------------
+STEP 4 — SAFE GLOBAL FONT UPDATE
+----------------------------------------
+
+Add PT Serif font if not already included:
+
+<link href="https://fonts.googleapis.com/css2?family=PT+Serif:wght@400;700&display=swap" rel="stylesheet">
+
+Apply it ONLY as the base body font:
+
+body {
+  font-family: 'PT Serif', serif;
+}
+
+IMPORTANT:
+
+- Do NOT override heading fonts if they already exist
+- Do NOT change font sizes
+- Do NOT change spacing or line-height unless required for rendering
+- Maintain current visual hierarchy
+
+----------------------------------------
+STEP 5 — PROTECT VISION PAGE
+----------------------------------------
+
+Ensure the Vision page:
+https://findingeden.info/vision
+
+- Remains unchanged
+- Uses the same layout and structure
+- Only inherits the font update (no design or spacing changes)
+
+----------------------------------------
+STEP 6 — FINAL VALIDATION
+----------------------------------------
+
+Before finishing:
+
+- /online-journal.html loads correctly
+- Navigation includes Online Journal
+- Share Your Story page still exists
+- Vision page unchanged
+- No layout shifts
+- No missing sections
+- Mobile responsive
+- No console errors
+
+----------------------------------------
+FINAL NOTE
+----------------------------------------
+
+This is a controlled update.
+
+Do NOT introduce new design elements.
+Do NOT re-theme the site.
+
+ONLY duplicate, modify safely, and connect the new Online Journal page.

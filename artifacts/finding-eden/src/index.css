@@ -85,7 +85,7 @@
   --input: 135 12% 82%;
   --ring: 135 18% 22%;
 
-  --app-font-sans: 'Inter', system-ui, -apple-system, sans-serif;
+  --app-font-sans: 'PT Serif', Georgia, serif;
   --app-font-serif: 'Cormorant Garamond', Georgia, serif;
   --app-font-mono: Menlo, monospace;
   --radius: 1.125rem;
