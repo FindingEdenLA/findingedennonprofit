@@ -1,0 +1,291 @@
+You are building a FINAL, COMPLETE, DEPLOY-READY website using the uploaded ZIP file and uploaded images.
+
+---
+
+SOURCE OF TRUTH:
+
+- The uploaded ZIP file contains the CURRENT Finding Eden website
+- The uploaded images are the ONLY images allowed
+- You MUST extract the ZIP and modify those exact files
+
+---
+
+CRITICAL RULES (NON-NEGOTIABLE):
+
+- DO NOT rebuild from scratch
+- DO NOT create a new site
+- DO NOT ignore the ZIP contents
+
+- DO NOT generate placeholder content
+- DO NOT generate new images
+- DO NOT use stock images
+- ONLY use images from the ZIP + uploaded images
+
+- DO NOT rename image files
+- DO NOT move images into folders
+- DO NOT create asset folders
+
+- ALL files must remain in the ROOT directory
+- This is REQUIRED so Netlify deployment works
+
+- DO NOT break CSS
+- DO NOT remove styles
+- DO NOT change file paths in a way that breaks design
+
+- DO NOT remove Formspree forms
+- KEEP all existing form integrations EXACTLY as they are
+
+- DO NOT leave any page incomplete
+- DO NOT leave broken links
+
+- DO NOT output explanations
+
+---
+
+🚨 CRITICAL PAGE PROTECTION:
+
+- The JOURNAL PAGE must remain EXACTLY AS IS
+- DO NOT modify it
+- DO NOT rewrite it
+- DO NOT restyle it
+- DO NOT remove anything from it
+
+---
+
+GOAL:
+
+Transform the existing Finding Eden website into a FINAL, PREMIUM, FULLY COMPLETE WEBSITE.
+
+This version must:
+- feel cohesive
+- feel emotionally grounded
+- feel professional
+- require ZERO edits after completion
+
+---
+
+CONTENT RULES:
+
+- Use ALL existing content from the ZIP
+- CLEAN it (spacing, formatting, readability)
+- REMOVE repetition
+- IMPROVE clarity and flow
+
+- EXPAND weak sections into complete content
+- DO NOT replace core messaging
+- DO NOT invent unrelated new messaging
+
+Tone:
+- human
+- grounded
+- emotionally real
+- not clinical
+- not generic
+
+---
+
+SITE STRUCTURE (FINAL REQUIRED):
+
+KEEP and IMPROVE:
+
+- index.html
+- about.html
+- programs.html
+- vision.html
+- launch-event.html
+- voices-of-strength.html
+- share-your-story.html
+- resources.html
+- get-involved.html
+- funders.html
+- contact.html
+- donate.html
+- journal page (UNCHANGED)
+
+---
+
+ADD NEW FULLY BUILT PAGES:
+
+- start-here.html
+- in-the-moment-tools.html
+
+---
+
+ADD FULL RESOURCE ARTICLES:
+
+- article-trauma.html
+- article-emotional-flashbacks.html
+- article-boundaries.html
+- article-creative-healing.html
+
+Each must be:
+- fully written
+- not repetitive
+- practical and clear
+- aligned with existing voice
+
+---
+
+FOUNDER IMAGE:
+
+- Use the black-and-white portrait from uploaded images
+- Replace current founder image with it
+- Keep layout clean and professional
+
+---
+
+IMAGE USAGE:
+
+Use ONLY provided images and place intentionally:
+
+- Home → strongest community/welcome image
+- About → founder image
+- Programs → movement / creative / group images
+- Launch Event → event space images
+- Voices → emotional group imagery
+- Resources → calm/simple visuals
+
+- DO NOT leave empty sections
+
+---
+
+APP INTEGRATION (REQUIRED):
+
+Create a new page:
+
+app.html
+
+Embed this EXACT app:
+
+https://eac5dc22-7425-4f4d-84f5-a4131b29c285-00-3sytkpn3xexmh.worf.replit.dev/finding-eden/
+
+Requirements:
+- responsive iframe
+- clean layout
+- styled consistently with site
+
+---
+
+NAVIGATION (FINAL):
+
+Must be consistent across ALL pages:
+
+- Home
+- About
+- Programs
+- Start Here
+- Tools
+- Resources
+- Voices
+- Event
+- Get Involved
+- App
+- Donate
+
+---
+
+HOME PAGE (UPGRADE):
+
+- Clear, grounded hero
+- Strong but calm messaging
+- Clean sections:
+  - what this is
+  - who it’s for
+  - how it helps
+  - pathways (Start Here, Tools, Voices, Resources)
+  - launch event
+  - get involved
+
+- Remove clutter and repetition
+
+---
+
+ABOUT PAGE:
+
+- Refine founder story (DO NOT replace it)
+- Improve flow and clarity
+- Keep it real and grounded
+
+---
+
+PROGRAMS PAGE:
+
+Organize clearly into:
+
+- somatic movement
+- creative healing
+- nervous system support
+- community circles
+- youth programs
+- storytelling
+
+---
+
+START HERE PAGE:
+
+- Designed for overwhelmed users
+- Calm tone
+- Clear direction
+
+---
+
+IN THE MOMENT TOOLS:
+
+Include real exercises:
+
+- breathing
+- grounding
+- sensory reset
+- movement
+
+Organize by:
+
+- anxiety
+- overwhelm
+- shutdown
+- racing thoughts
+
+---
+
+VOICES PAGE:
+
+- Improve layout
+- Keep real storytelling
+- Strong submission CTA
+
+---
+
+DESIGN:
+
+- Premium, calm, modern
+- Soft neutral tones
+- Strong spacing
+- Clean typography
+- Mobile optimized
+
+---
+
+FINAL QA (MANDATORY):
+
+- No broken links
+- No missing images
+- No placeholder text
+- No repeated content
+- Navigation works everywhere
+- All pages load correctly
+- Fully deployable immediately
+
+---
+
+OUTPUT:
+
+Return the FULL updated project:
+
+- All HTML files complete
+- CSS working
+- Images correctly linked
+
+DO NOT explain anything.
+DO NOT leave anything incomplete.
+
+THIS IS THE FINAL VERSION.

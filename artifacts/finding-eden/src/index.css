@@ -1,0 +1,162 @@
+@import "tailwindcss";
+@import "tw-animate-css";
+
+@custom-variant dark (&:is(.dark *));
+
+@theme inline {
+  --color-background: hsl(var(--background));
+  --color-foreground: hsl(var(--foreground));
+  --color-border: hsl(var(--border));
+  --color-input: hsl(var(--input));
+  --color-ring: hsl(var(--ring));
+
+  --color-card: hsl(var(--card));
+  --color-card-foreground: hsl(var(--card-foreground));
+  --color-card-border: hsl(var(--card-border));
+
+  --color-popover: hsl(var(--popover));
+  --color-popover-foreground: hsl(var(--popover-foreground));
+  --color-popover-border: hsl(var(--popover-border));
+
+  --color-primary: hsl(var(--primary));
+  --color-primary-foreground: hsl(var(--primary-foreground));
+  --color-primary-border: var(--primary-border);
+
+  --color-secondary: hsl(var(--secondary));
+  --color-secondary-foreground: hsl(var(--secondary-foreground));
+  --color-secondary-border: var(--secondary-border);
+
+  --color-muted: hsl(var(--muted));
+  --color-muted-foreground: hsl(var(--muted-foreground));
+  --color-muted-border: var(--muted-border);
+
+  --color-accent: hsl(var(--accent));
+  --color-accent-foreground: hsl(var(--accent-foreground));
+  --color-accent-border: var(--accent-border);
+
+  --color-destructive: hsl(var(--destructive));
+  --color-destructive-foreground: hsl(var(--destructive-foreground));
+  --color-destructive-border: var(--destructive-border);
+
+  --font-sans: var(--app-font-sans);
+  --font-serif: var(--app-font-serif);
+  --font-mono: var(--app-font-mono);
+
+  --radius-sm: calc(var(--radius) - 4px);
+  --radius-md: calc(var(--radius) - 2px);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) + 4px);
+}
+
+:root {
+  --button-outline: rgba(0,0,0,.10);
+  --badge-outline: rgba(0,0,0,.05);
+  --opaque-button-border-intensity: -8;
+  --elevate-1: rgba(0,0,0,.03);
+  --elevate-2: rgba(0,0,0,.08);
+
+  --background: 46 33% 95%;
+  --foreground: 135 16% 17%;
+  --border: 135 12% 85%;
+  --card: 46 33% 98%;
+  --card-foreground: 135 16% 17%;
+  --card-border: 135 10% 88%;
+  --sidebar: 46 33% 95%;
+  --sidebar-foreground: 135 16% 17%;
+  --sidebar-border: 135 12% 85%;
+  --sidebar-primary: 135 18% 22%;
+  --sidebar-primary-foreground: 0 0% 100%;
+  --sidebar-accent: 135 18% 88%;
+  --sidebar-accent-foreground: 135 16% 17%;
+  --sidebar-ring: 135 18% 22%;
+  --popover: 46 33% 98%;
+  --popover-foreground: 135 16% 17%;
+  --popover-border: 135 10% 88%;
+  --primary: 135 18% 22%;
+  --primary-foreground: 0 0% 100%;
+  --secondary: 135 18% 88%;
+  --secondary-foreground: 135 16% 17%;
+  --muted: 135 15% 90%;
+  --muted-foreground: 135 10% 42%;
+  --accent: 135 18% 88%;
+  --accent-foreground: 135 16% 17%;
+  --destructive: 0 70% 50%;
+  --destructive-foreground: 0 0% 100%;
+  --input: 135 12% 82%;
+  --ring: 135 18% 22%;
+
+  --app-font-sans: 'Inter', system-ui, -apple-system, sans-serif;
+  --app-font-serif: 'Cormorant Garamond', Georgia, serif;
+  --app-font-mono: Menlo, monospace;
+  --radius: 1.125rem;
+
+  --shadow-sm: 0 2px 8px rgba(36,49,40,.08);
+  --shadow: 0 14px 40px rgba(36,49,40,.10);
+  --shadow-lg: 0 20px 60px rgba(36,49,40,.14);
+  --tracking-normal: 0em;
+  --spacing: 0.25rem;
+
+  --primary-border: hsl(from hsl(var(--primary)) h s calc(l + var(--opaque-button-border-intensity)) / alpha);
+  --secondary-border: hsl(from hsl(var(--secondary)) h s calc(l + var(--opaque-button-border-intensity)) / alpha);
+  --muted-border: hsl(from hsl(var(--muted)) h s calc(l + var(--opaque-button-border-intensity)) / alpha);
+  --accent-border: hsl(from hsl(var(--accent)) h s calc(l + var(--opaque-button-border-intensity)) / alpha);
+  --destructive-border: hsl(from hsl(var(--destructive)) h s calc(l + var(--opaque-button-border-intensity)) / alpha);
+  --popover-border: hsl(var(--popover-border));
+  --sidebar-primary-border: hsl(from hsl(var(--sidebar-primary)) h s calc(l + var(--opaque-button-border-intensity)) / alpha);
+  --sidebar-accent-border: hsl(from hsl(var(--sidebar-accent)) h s calc(l + var(--opaque-button-border-intensity)) / alpha);
+}
+
+@layer base {
+  * {
+    @apply border-border;
+    box-sizing: border-box;
+  }
+  html { scroll-behavior: smooth; }
+  body {
+    @apply bg-background text-foreground antialiased;
+    font-family: var(--app-font-sans);
+    line-height: 1.65;
+    margin: 0;
+  }
+  h1, h2, h3, h4 {
+    font-family: var(--app-font-serif);
+    line-height: 1.1;
+    margin: 0 0 0.75rem;
+  }
+  h1 { font-size: clamp(2.5rem, 5vw, 5rem); }
+  h2 { font-size: clamp(1.8rem, 3vw, 3.2rem); }
+  h3 { font-size: clamp(1.2rem, 2vw, 1.9rem); }
+  p { margin: 0 0 1rem; }
+  a { color: inherit; text-decoration: none; }
+  img { max-width: 100%; display: block; }
+}
+
+/* Eden site-specific utilities */
+.eden-eyebrow {
+  letter-spacing: .16em;
+  text-transform: uppercase;
+  font-size: .78rem;
+  color: #6f8072;
+  font-weight: 700;
+  display: block;
+  margin-bottom: .5rem;
+}
+
+.eden-lead {
+  font-size: 1.15rem;
+  max-width: 60ch;
+  color: #3d5045;
+}
+
+.eden-badge {
+  display: inline-block;
+  background: #d7e0d7;
+  border: 1px solid rgba(47,64,52,.1);
+  border-radius: 999px;
+  padding: .25rem .85rem;
+  font-size: .82rem;
+  font-weight: 600;
+  color: #2f4034;
+  margin-right: .4rem;
+  margin-bottom: .4rem;
+}

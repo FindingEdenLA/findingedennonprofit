@@ -1,0 +1,31 @@
+kind = "web"
+previewPath = "/"
+title = "Finding Eden"
+version = "1.0.0"
+id = "artifacts/finding-eden"
+router = "path"
+
+[[integratedSkills]]
+name = "react-vite"
+version = "1.0.0"
+
+[[services]]
+localPort = 21405
+name = "web"
+paths = ["/"]
+
+[services.development]
+run = "pnpm --filter @workspace/finding-eden run dev"
+
+[services.env]
+PORT = "21405"
+BASE_PATH = "/"
+
+[services.production]
+build = ["pnpm", "--filter", "@workspace/finding-eden", "run", "build"]
+publicDir = "artifacts/finding-eden/dist/public"
+serve = "static"
+
+[[services.production.rewrites]]
+from = "/*"
+to = "/index.html"
