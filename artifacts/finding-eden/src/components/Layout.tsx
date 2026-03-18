@@ -11,7 +11,7 @@ const navLinks = [
   { href: "/voices", label: "Voices" },
   { href: "/event", label: "Event" },
   { href: "/get-involved", label: "Get Involved" },
-  { href: "/app", label: "App" },
+  { href: "https://eac5dc22-7425-4f4d-84f5-a4131b29c285-00-3sytkpn3xexmh.worf.replit.dev/finding-eden/", label: "App", external: true },
   { href: "/online-journal", label: "Online Journal" },
 ];
 
@@ -93,18 +93,35 @@ function Header() {
           >
             {navLinks.map((link) => (
               <li key={link.href}>
-                <Link
-                  href={link.href}
-                  style={{
-                    fontSize: ".9rem",
-                    color: location === link.href ? "#2f4034" : "#5a675f",
-                    fontWeight: location === link.href ? 600 : 400,
-                    padding: ".25rem .1rem",
-                  }}
-                  onClick={() => setOpen(false)}
-                >
-                  {link.label}
-                </Link>
+                {link.external ? (
+                  <a
+                    href={link.href}
+                    target="_blank"
+                    rel="noopener"
+                    style={{
+                      fontSize: ".9rem",
+                      color: "#5a675f",
+                      fontWeight: 400,
+                      padding: ".25rem .1rem",
+                    }}
+                    onClick={() => setOpen(false)}
+                  >
+                    {link.label}
+                  </a>
+                ) : (
+                  <Link
+                    href={link.href}
+                    style={{
+                      fontSize: ".9rem",
+                      color: location === link.href ? "#2f4034" : "#5a675f",
+                      fontWeight: location === link.href ? 600 : 400,
+                      padding: ".25rem .1rem",
+                    }}
+                    onClick={() => setOpen(false)}
+                  >
+                    {link.label}
+                  </Link>
+                )}
               </li>
             ))}
             <li>
